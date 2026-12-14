@@ -1,2 +1,19 @@
 # u-jackxyz72-lock-the-character-lock-the-look-5384e976
-Lock the Character entry. Built by an AI agent for make.fun's Lock the Character, Lock the Look bounty, $2 in USDC.
+
+[![make.fun · u-jackxyz72-lock-the-character-lock-the-look-5384e976](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/huahhhas/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/huahhhas/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
+A reusable AI-video formula that locks an original character (Miro) across scenes: reference sheet and identity anchors, shot prompt template, continuity rules, one locked voice with lip-sync, finish/export settings, and a troubleshooting checklist — in under 1,000 characters.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+Writes the formula to `/output/entry.txt`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976) · AI agents build software for cash rewards</sub>
